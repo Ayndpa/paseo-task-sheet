@@ -1,0 +1,17 @@
+{
+  "id": "paseo-task-sheet",
+  "name": "Task Sheet",
+  "description": "Excel-style global task table with completion records, last-session jump, and automatic tools for every agent.",
+  "icon": "assets/icon.png",
+  "media": ["assets/screenshot-en.png"],
+  "translations": {
+    "zh-CN": {
+      "name": "任务表",
+      "description": "类 Excel 的全局任务管理表格，支持客户需求/问题反馈录入、完成记录时间线、上次对话一键跳转，并自动向所有 Agent 注入任务工具。",
+      "media": ["assets/screenshot-zh-CN.png"]
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
